@@ -37,7 +37,7 @@
         "symfony/string": "8.1.*",
         "symfony/translation": "8.1.*",
         "symfony/twig-bundle": "8.1.*",
-        "symfony/ux-turbo": "^2.36.3",
+        "symfony/ux-turbo": "^2.36.4",
         "symfony/validator": "8.1.*",
         "symfony/web-link": "8.1.*",
         "symfony/yaml": "8.1.*",
@@ -99,7 +99,7 @@
     },
     "require-dev": {
         "deployer/deployer": "^7.5.12",
-        "phpunit/phpunit": "^12.5.47",
+        "phpunit/phpunit": "^12.5.48",
         "symfony/browser-kit": "8.1.*",
         "symfony/css-selector": "8.1.*",
         "symfony/debug-bundle": "8.1.*",
