@@ -10,39 +10,28 @@
  *     be used as an "entrypoint" (and passed to the importmap() Twig function).
  *
  * The "importmap:require" command can be used to add new entries to this file.
+ *
+ * @return array<string, array{    // Import name as key, description of the imported file as value
+ *     path: string,               // Logical, relative or absolute path to the file
+ *     type?: 'js'|'css'|'json',   // Type of the file, defaults to 'js'
+ *     entrypoint?: bool,          // Whether the file is an entrypoint, for 'js' only
+ * }|array{
+ *     version: string,            // Version of the remote package
+ *     package_specifier?: string, // Remote "package-name/path" specifier, defaults to the import name
+ *     type?: 'js'|'css'|'json',
+ *     entrypoint?: bool,
+ *     esm?: bool,                 // Whether jsDelivr's ESM build is used, defaults to true
+ * }>
  */
 return [
-    'app' => [
-        'path' => './assets/app.js',
-        'entrypoint' => true,
-    ],
-    '@hotwired/stimulus' => [
-        'version' => '3.2.2',
-    ],
-    '@symfony/stimulus-bundle' => [
-        'path' => './vendor/symfony/stimulus-bundle/assets/dist/loader.js',
-    ],
-    '@hotwired/turbo' => [
-        'version' => '7.3.0',
-    ],
-    '@fontsource-variable/inter/index.css' => [
-        'version' => '5.2.8',
-        'type' => 'css',
-    ],
-    'flowbite' => [
-        'version' => '4.0.1',
-    ],
-    '@popperjs/core' => [
-        'version' => '2.11.8',
-    ],
-    'flowbite-datepicker' => [
-        'version' => '2.0.0',
-    ],
-    'flowbite/dist/flowbite.min.css' => [
-        'version' => '4.0.1',
-        'type' => 'css',
-    ],
-    'turbo-view-transitions' => [
-        'version' => '0.3.0',
-    ],
+    '@fontsource-variable/inter/index.css' => ['version' => '6.0.2', 'type' => 'css'],
+    '@hotwired/stimulus' => ['version' => '3.2.2'],
+    '@hotwired/turbo' => ['version' => '8.0.23'],
+    '@popperjs/core' => ['version' => '2.11.8'],
+    '@symfony/stimulus-bundle' => ['path' => './vendor/symfony/stimulus-bundle/assets/dist/loader.js'],
+    'app' => ['path' => './assets/app.js', 'entrypoint' => true],
+    'flowbite' => ['version' => '5.0.0'],
+    'flowbite-datepicker' => ['version' => '2.0.0'],
+    'flowbite/dist/flowbite.min.css' => ['version' => '5.0.0', 'type' => 'css'],
+    'turbo-view-transitions' => ['version' => '0.3.0'],
 ];
